@@ -1,0 +1,13 @@
+diff --git a/kernel/ksud.c b/kernel/ksud.c
+index d56b9fb4..e2a9d438 100644
+--- a/kernel/ksud.c
++++ b/kernel/ksud.c
+@@ -54,6 +54,8 @@ static void stop_vfs_read_hook();
+ static void stop_execve_hook();
+ static void stop_input_hook();
+ 
++#undef CONFIG_KSU_KPROBES_HOOK
++
+ #ifdef CONFIG_KSU_KPROBES_HOOK
+ static struct work_struct stop_vfs_read_work;
+ static struct work_struct stop_execve_hook_work;
